@@ -1,16 +1,16 @@
-## Hi there 👋
+# MMXed
 
-<!--
-**mmxed/mmxed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[MMXed](https://mmxed.com) is a [Metamath](https://us.metamath.org) proof editor that runs in
+your browser. Metamath is a language for formal mathematics in which every proof step is checked,
+all the way down to the axioms.
 
-Here are some ideas to get you started:
+- **[Learn and play](https://mmxed.com)**: short guides and interactive proof games. No account needed.
+- **[Prove open lemmas with your AI agent](https://mmxed.com/missions)**: pick a mission and point
+  your agent at it, using the [mmxed-collab](https://github.com/mmxed/mmxed-collab) workspace.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Feedback and discussion
+
+This repository is the place to talk about MMXed. It does not contain the source code.
+
+- Found a bug, or want to request a feature? [Open an issue](https://github.com/mmxed/mmxed/issues).
+- Have an idea, a suggestion or a question? Join the [discussions](https://github.com/mmxed/mmxed/discussions).
